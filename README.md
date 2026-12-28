@@ -5,7 +5,6 @@
 
 - 🌱 Currently learning new technologies
 - 💡 Interested in software development
-- 🤝 Open to collaborating on projects
 
 ### 🛠️ Technologies
 `Flutter` `Dart` `Python` `Git` `GitHub`
