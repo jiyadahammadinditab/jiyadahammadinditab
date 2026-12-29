@@ -1,10 +1,10 @@
 
 # Hi, I'm Jiyad 👋
 
-💻 Developer | 🚀 Tech Enthusiast
+💻 Engineer | 🚀 Tech Enthusiast
 
 - 🌱 Currently learning new technologies
-- 💡 Interested in software development
+- 💡 Interested in software engineering
 
 ### 🛠️ Technologies
 `Flutter` `Dart` `Python` `Git` `GitHub`
